@@ -1,0 +1,48 @@
+{
+  "item": {
+    "id": "com.fortis.pogocat",
+    "restype": "quick_app",
+    "name": "猫咪大弹跳",
+    "description": "点击屏幕进行空中跳跃，收集宝石和妖精猫，挑战高分。收集20只猫咪、强化能力、完成100项任务和领取免费礼物。\n适配机型：\n小米手环9 Pro（固件3.1.190）",
+    "preview": [
+      "media/02-jump.png",
+      "media/04-result.png",
+      "media/05-detail.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "Fortis",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "0.0.1",
+      "file_name": "downloads/com.fortis.pogocat.release.0.0.1.rpk",
+      "versionCode": 1,
+      "sha256": "373b8135f7cf940b8a3724cb6bed63a7f139f25907d6fc0b35a4fd4d7b81f810"
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        },
+        {
+          "type": "resource",
+          "id": "kern"
+        }
+      ]
+    },
+    "resourceCryptoV2": {
+      "xmb9p": "373b8135f7cf940b8a3724cb6bed63a7f139f25907d6fc0b35a4fd4d7b81f810"
+    }
+  }
+}
